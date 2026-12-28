@@ -1,5 +1,7 @@
 # AGENTS.md
 
+AI is welcome here, see [AI_POLICY.md](AI_POLICY.md).
+
 ## Project Overview
 - This repository contains the Rotary Dial Tester web app with WebSerial and WebMCP support.
 - Browser app assets and modules live in `src/`.

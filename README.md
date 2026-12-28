@@ -5,6 +5,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # Rotary Dial Tester (WebSerial)
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 This app implements a rotary dial tester as a web app using **navigator.serial** (Web Serial API)
 and modern **ESM (*.mjs)** modules.
 
